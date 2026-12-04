@@ -1,7 +1,7 @@
 {
   "name": "gtm-strategist",
-  "description": "12 GTM skills based on the GTM Strategist methodology by Maja Voje. Covers the complete go-to-market journey from foundations to scaling sales — 100 tasks across 12 phases.",
-  "version": "1.0.0",
+  "description": "12 GTM skills based on the GTM Strategist methodology by Maja Voje. Covers the complete go-to-market journey from foundations to scaling sales — 100 tasks across 12 phases. This fork adds 2 Core guardrail skills (approving-core, checking-fit), a session log and evidence tags.",
+  "version": "1.1.0",
   "author": {
     "name": "Maja Voje"
   },
