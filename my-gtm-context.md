@@ -4,6 +4,8 @@
 
 Fill in the sections below. Every skill reads this file to personalize its output for your specific product and market. You don't need to complete everything at once — fill in what you know, and the skills will ask you about anything that's missing.
 
+> **Evidence tags:** where you can, mark answers `[EVIDENCE]` (data, named customers, recordings), `[BELIEF]` (you think so but haven't checked) or `[UNKNOWN]` (nobody knows yet). Claude adds the tags when it interviews you.
+
 ---
 
 ## 1. Product / Service
@@ -145,3 +147,16 @@ Have you already completed any GTM work? List what exists so skills can build on
 ```
 
 Examples: "We did 15 customer interviews", "We have a landing page at xyz.com", "We tested pricing with 50 prospects"
+
+---
+
+## 12. Core Approvers
+
+Who can approve or change your Core (the approved ICP, positioning and messaging)? Used by the `approving-core` and `checking-fit` skills.
+
+```
+[Your answer here]
+```
+
+**Founder(s) / approvers:** [Name and role of everyone who can approve the Core]
+**Team members who will run fit checks:** [Name and role]

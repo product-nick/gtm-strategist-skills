@@ -39,6 +39,23 @@ Work through them in order (recommended) or jump to what you need right now.
 
 **Total: 100 tasks across 12 phases of your GTM journey.**
 
+### Core Guardrails (added in this fork)
+
+This fork adds two skills and three working rules on top of the 12 phases. They are not part of the original GTM Strategist methodology.
+
+| Skill | What it does | When |
+|-------|--------------|------|
+| **Approving Core** | Checks the Phase 3 archetype and the Phase 6 positioning and messaging against each other, assembles them into one approved, versioned **Core** (`core/core.md`) with guardrails and review triggers, and records who approved it | After Phase 6, and on every revision |
+| **Checking Fit** | Checks a planned feature, target segment, pricing change or piece of copy against the approved Core. Returns a verdict, what the change entails, and what to adjust | Any time after approval |
+
+- **Session log.** Each session records what was covered and where to resume in `outputs/00-session-log.md`, so a later session or another person can pick up.
+- **Evidence tags.** Every answer is marked `[EVIDENCE]`, `[BELIEF]` or `[UNKNOWN]`, so the founder knows which parts of the Core are proven when approving it.
+- **Protected Core.** Only `approving-core` can change `core/`, and only on an explicit yes from a named approver. Team members can run fit checks but cannot change the Core.
+- **Four fit verdicts.** FITS, FITS WITH ADJUSTMENTS, STRETCHES THE CORE, BREAKS THE CORE. Each report lists the options: adjust the proposal, run a bounded experiment, revise the Core, or drop it.
+- **Pattern watch.** Three fit checks pointing the same way trigger a recommendation to review the Core.
+
+Try: *"I'm ready to approve our Core"* or *"We're planning [feature]. Does it fit?"*
+
 ---
 
 ## Quick Start
